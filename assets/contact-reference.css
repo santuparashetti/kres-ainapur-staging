@@ -1,0 +1,81 @@
+.contact-reference-page{--nu:clamp(.76px,.07974482vw,1.27px);--ncte-frame:min(87.6vw,1480px);--contact-gold:#be820f}
+.contact-reference-page .mast{font:550 calc(14 * var(--nu))/1.28 var(--camp-serif)}
+.contact-reference-page .mast .wrap{padding:calc(8 * var(--nu)) calc(8 * var(--nu))}
+.contact-reference-page .mast a{font-family:var(--camp-sans)}
+.contact-reference-page .header-inner{min-height:calc(89 * var(--nu));padding-block:calc(8 * var(--nu))}
+.contact-reference-page .site-header .brand{gap:calc(11 * var(--nu))}
+.contact-reference-page .site-header .brand img{width:calc(81 * var(--nu));height:calc(63 * var(--nu))}
+.contact-reference-page .site-header .brand b{font-size:calc(25 * var(--nu))}
+.contact-reference-page .site-header .brand small{font-size:calc(11.2 * var(--nu));letter-spacing:.27em}
+.contact-reference-page .site-header nav{gap:calc(20 * var(--nu))}
+.contact-reference-page .site-header nav a{font:650 calc(13.7 * var(--nu))/1.15 var(--camp-serif)}
+.contact-reference-page .site-header nav a[aria-current]{color:#0a1d36;border-color:#bf8719}
+.college-contact-hero{background:#f8f3eb;overflow:hidden}
+.college-contact-hero-inner{min-height:calc(211 * var(--nu));display:grid;grid-template-columns:49% 51%;align-items:center}
+.college-contact-copy{padding:calc(12 * var(--nu)) 0 calc(18 * var(--nu))}
+.college-contact-hero .ncte-crumb{font:550 calc(14 * var(--nu))/1.3 var(--camp-serif)}
+.college-contact-hero .ncte-crumb a{text-decoration:underline}
+.college-contact-hero .ncte-crumb [aria-current]{font-style:italic}
+.contact-reference-page .college-contact-copy h1{font:680 calc(54.5 * var(--nu))/1.1 var(--camp-serif);letter-spacing:-.052em;margin:calc(15 * var(--nu)) 0 calc(13 * var(--nu))}
+.contact-reference-page .college-contact-copy h1:after{display:block;background:transparent;width:calc(215 * var(--nu));height:calc(13 * var(--nu));border-top:calc(4 * var(--nu)) solid #c28c1e;border-radius:50%;transform:rotate(-3deg);margin-top:calc(9 * var(--nu))}
+.college-contact-copy p{font:560 calc(16.5 * var(--nu))/1.4 var(--camp-sans)}
+.college-contact-campus{width:104%;max-width:none;height:auto;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(0deg,transparent,#000 8%,#000 98%,transparent);mask-composite:intersect}
+.college-contact-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(47 * var(--nu));padding:calc(33 * var(--nu)) 0 calc(27 * var(--nu));align-items:start}
+.contact-reference-page .college-contact-details h2{color:#0c2042;font:italic 650 calc(40 * var(--nu))/1.18 CollegeTextItalic,var(--camp-serif);letter-spacing:-.035em;margin:0;border-bottom:1px solid var(--contact-gold);padding-bottom:calc(11 * var(--nu))}
+.college-visit{background:#f8f3eb;border-radius:7px;padding:calc(22 * var(--nu)) calc(43 * var(--nu)) calc(25 * var(--nu))}
+.college-visit h2{display:flex;align-items:center;gap:calc(24 * var(--nu))}
+.college-visit h2 svg{width:calc(43 * var(--nu));height:calc(47 * var(--nu));color:var(--contact-gold);flex:none}
+.college-visit address{margin:calc(10 * var(--nu)) 0 calc(18 * var(--nu));font:540 calc(17.5 * var(--nu))/1.55 var(--camp-sans)}
+.college-directions{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:calc(228 * var(--nu));padding:calc(9 * var(--nu)) calc(17 * var(--nu));border-radius:5px;color:white;background:#0c2b52;font:740 calc(17.5 * var(--nu))/1.22 var(--camp-sans);text-decoration:none}
+.college-directions:hover{background:#174575}
+.college-call{padding:calc(15 * var(--nu)) calc(10 * var(--nu)) 0 0}
+.college-call dl{margin:calc(4 * var(--nu)) 0 0}
+.college-call dl>div{display:grid;grid-template-columns:46% 54%;align-items:center;border-bottom:1px solid #d6ccbe;min-height:calc(41 * var(--nu))}
+.college-call dt,.college-call dd{font:570 calc(17 * var(--nu))/1.25 var(--camp-sans)}
+.college-call dt{display:flex;align-items:center;gap:calc(26 * var(--nu));padding-left:calc(4 * var(--nu))}
+.college-call dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.college-call dd a{text-underline-offset:4px}
+.college-call svg{width:calc(28 * var(--nu));height:calc(28 * var(--nu));flex:none;color:var(--contact-gold)}
+.contact-reference-page .college-map{width:min(89.5vw,1530px);border:1px solid #dadfd7;border-radius:calc(15 * var(--nu));position:relative;overflow:hidden;background:#e8efe5;margin-bottom:calc(35 * var(--nu))}
+.college-map iframe{display:block;width:100%;height:calc(313 * var(--nu));border:0}
+.college-map-fallback{position:absolute;right:calc(12 * var(--nu));top:calc(12 * var(--nu));background:white;color:#0c3672;border:1px solid #d9ded7;border-radius:5px;padding:8px 10px;font:670 .84rem/1.25 var(--camp-sans);text-underline-offset:3px;box-shadow:0 2px 7px #18261d30}
+.contact-reference-page footer{border:0;padding:calc(25 * var(--nu)) 0 calc(36 * var(--nu));font:530 calc(14 * var(--nu))/1.45 var(--camp-sans)}
+.contact-reference-page .ncte-footer-grid{grid-template-columns:39% 31.5% 29.5%;padding:0 calc(27 * var(--nu)) calc(22 * var(--nu))}
+.contact-reference-page .ncte-footer-grid>div+div{padding-left:calc(49 * var(--nu))}
+.contact-reference-page .ncte-footer h2{color:white;font-size:calc(20 * var(--nu));margin-bottom:calc(6 * var(--nu))}
+.contact-reference-page .ncte-footer .brand img{width:calc(74 * var(--nu));height:calc(60 * var(--nu))}
+.contact-reference-page .ncte-contact a{margin-bottom:0}
+.college-contact-footer-end{padding-top:calc(10 * var(--nu));font-family:var(--camp-serif)}
+@media(max-width:1030px){
+ .contact-reference-page{--ncte-frame:calc(100% - 36px)}
+ .contact-reference-page .site-header nav{gap:calc(12 * var(--nu))}
+ .contact-reference-page .college-contact-copy h1{font-size:clamp(2.15rem,4.5vw,3.1rem)}
+ .college-contact-details{gap:22px}
+ .college-visit{padding:17px 20px}
+ .college-call dt{gap:9px}
+}
+@media(max-width:660px){
+ .contact-reference-page{--ncte-frame:calc(100% - 30px)}
+ .contact-reference-page .mast{font-size:.67rem}
+ .contact-reference-page .header-inner{min-height:54px}
+ .contact-reference-page .site-header .brand img{width:52px;height:42px}
+ .contact-reference-page .site-header .brand b{font-size:1.05rem}
+ .contact-reference-page .site-header .brand small{font-size:.48rem}
+ .college-contact-hero-inner,.college-contact-details{grid-template-columns:1fr}
+ .college-contact-copy{padding:15px 0 5px}
+ .college-contact-campus{width:100%;max-height:131px;object-fit:contain}
+ .college-contact-copy p{font-size:.91rem}
+ .college-contact-details{padding-block:18px 20px}
+ .college-call{padding:0}
+ .college-call dl>div{grid-template-columns:37% 63%;min-height:44px}
+ .college-call dt,.college-call dd,.college-visit address{font-size:.89rem}
+ .college-visit h2{gap:13px}
+ .contact-reference-page .college-contact-details h2{font-size:1.92rem}
+ .contact-reference-page .college-map{width:var(--ncte-frame);margin-bottom:22px}
+ .college-map iframe{height:325px}
+ .college-map-fallback{position:static;display:block;border:0;border-radius:0;box-shadow:none}
+ .contact-reference-page .ncte-footer-grid{grid-template-columns:1fr 1fr;padding-inline:0}
+ .contact-reference-page .ncte-footer-grid>div+div{padding-left:0}
+ .contact-reference-page .ncte-footer .brand img{width:54px;height:44px}
+}
+@media(max-width:660px){.college-call dl>div{grid-template-columns:40% 60%;column-gap:0}.college-call dt{font-size:.85rem}}
