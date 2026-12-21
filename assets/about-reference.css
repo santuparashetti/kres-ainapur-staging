@@ -112,6 +112,9 @@
 .about-reference-page .about-people{row-gap:calc(16 * var(--au))}
 
 
-/* Keep the building base and foreground in the shallow banner crop. */
-body.about-reference-page .shared-page-banner-photo .page-banner-art img{object-position:center bottom}
+}
+/* Keep the original façade edge to edge; trim only excess sky and lawn. */
+body.about-reference-page .shared-page-banner-photo .page-banner-art{border-radius:8px}
+body.about-reference-page .shared-page-banner-photo .page-banner-art img{
+ height:auto;max-height:none;aspect-ratio:1915/540;object-fit:cover;object-position:center 90%;
 }
