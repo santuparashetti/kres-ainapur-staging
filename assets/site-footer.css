@@ -39,7 +39,7 @@ body footer.common-site-footer{--focus:var(--gold-light);margin:var(--end) 0 0;m
  display:grid;place-items:center;width:2.15rem;height:2.15rem;flex:none;
 }
 .common-site-footer .college-foot-credit-mark img{
- width:100%;height:auto;display:block;filter:brightness(0) invert(1);opacity:.9;
+ width:100%;height:auto;display:block;
 }
 .college-foot-end>a[href="#college-page-top"]{justify-self:end;grid-column:2;grid-row:1}
 @media(min-width:48rem){
