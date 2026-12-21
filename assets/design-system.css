@@ -72,7 +72,7 @@ th{font-weight:600;text-align:start}
 #main .hero-copy .actions{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:1.5rem 0 0}
 #main .hero-copy .home-secondary{display:inline-flex;align-items:center;min-height:var(--touch);white-space:normal}
 #main .home-hero-photo{width:100%;height:auto;aspect-ratio:auto;max-height:none;margin:0}
-#main .home-hero-photo img{width:100%;height:auto;max-height:26rem;object-fit:contain}
+#main .home-hero-photo img{width:100%;height:auto;max-height:none;object-fit:contain}
 #main .home-links,#main .principal{width:var(--shell);margin-inline:auto;background:var(--navy)}
 #main .shortcut-grid{gap:0;margin-block:0;padding-inline:0}
 #main .shortcut-grid a{min-height:2.75rem;padding:.75rem 1rem;min-width:0}
@@ -161,7 +161,6 @@ th{font-weight:600;text-align:start}
 }
 @media(max-width:47.99rem){
  #main .hero .hero-grid{padding-top:1.5rem}
- #main .home-hero-photo img{max-height:15rem}
  #main .shortcut-grid{grid-template-columns:1fr}
  #main .shortcut-grid a+a{border-left:0;border-top:1px solid var(--divider)}
  #main .faculty-book,#main .principal .campus-outline{display:block;max-width:min(100%,12rem);height:auto;justify-self:center}
