@@ -17,3 +17,17 @@
  area.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});
  area.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>45)select(at+(d<0?1:-1))},{passive:true});
 })();
+
+(() => {
+ const dialog=document.querySelector('.lightbox');
+ if(!dialog||!dialog.showModal)return;
+ const links=[...document.querySelectorAll('[data-photo-gallery] a')],img=dialog.querySelector('img'),count=dialog.querySelector('[data-count]');
+ let current=0, previousFocus=null;
+ const show=(index)=>{current=(index+links.length)%links.length;img.src=links[current].href;img.alt=links[current].querySelector('img')?.alt||'Campus photo';count.textContent=(current+1)+' of '+links.length;};
+ links.forEach((link,i)=>link.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();previousFocus=link;show(i);dialog.showModal();dialog.querySelector('[data-close]').focus();}));
+ dialog.querySelector('[data-previous]').addEventListener('click',()=>show(current-1));dialog.querySelector('[data-next-photo]').addEventListener('click',()=>show(current+1));dialog.querySelector('[data-close]').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1));}});
+ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+ dialog.addEventListener('close',()=>previousFocus?.focus());
+})();
+
