@@ -1,10 +1,10 @@
 (() => {
- const nav=document.querySelector('#site-nav'),menu=document.querySelector('.menu-toggle'),mq=matchMedia('(max-width:880px)');
+ const nav=document.querySelector('#site-nav'),menu=document.querySelector('.menu-toggle'),mq=matchMedia('(max-width:74.99rem)');
  document.documentElement.classList.add('js');
  const reset=()=>{nav.hidden=mq.matches;menu.setAttribute('aria-expanded','false')};
  reset();mq.addEventListener('change',reset);
  menu.addEventListener('click',()=>{nav.hidden=!nav.hidden;menu.setAttribute('aria-expanded',String(!nav.hidden))});
- nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&mq.matches){reset();menu.focus()}});
+ menu.closest('.common-top-header').addEventListener('keydown',e=>{if(e.key==='Escape'&&mq.matches){reset();menu.focus()}});
  const area=document.querySelector('[data-ranks]');if(!area)return;
  const slides=[...area.querySelectorAll('.rank-slide')], controls=area.querySelector('.slide-controls'),status=area.querySelector('.rank-status');
  if(slides.length<2)return;

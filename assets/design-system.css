@@ -1,0 +1,312 @@
+/* Canonical public-site tokens; see docs/KRES-Website-Typography-and-Responsive-Design.md. */
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-italic.woff2) format("woff2");font-style:italic;font-weight:600;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Noto Sans Kannada";src:url(fonts/noto-sans-kannada.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
+:root{
+ --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+ --sans:"Source Sans 3",system-ui,Arial,sans-serif;
+ --navy:#0c2946;--ink:#24384d;--muted:#506175;--gold-text:#805614;
+ --gold-rule:#b88b38;--gold-light:#f0ca79;--ivory:#f8f3ea;--inverse:#d9e4ef;
+ --line:#dce3e9;--control:#658097;--white:#fff;--hover:#163e62;
+ --paper:var(--white);--gold:var(--gold-light);--blue:var(--navy);
+ --max:81.25rem;--edge:1rem;--gap:1rem;--section:2.25rem;--end:3rem;
+ --shell:min(var(--max),100% - 2 * var(--edge));
+ --intro-min:0px;--intro-pad:1.5rem;--art-height:8rem;
+ --mast-strip:2rem;--mast-row:4rem;--crest:2.25rem;--touch:3rem;
+ --pad-card:1rem;--directory-columns:1;--gallery-columns:1;--rank-columns:1;
+ --foot-pad:2rem 0 1.25rem;--divider:color-mix(in srgb,var(--gold-light) 50%,transparent);
+}
+@media(min-width:22.5rem){:root{--edge:1.25rem;--section:2.5rem;--end:3.5rem;--directory-columns:2;--rank-columns:2}}
+@media(min-width:37.5rem){:root{--gallery-columns:2}}
+@media(min-width:48rem){:root{--edge:2rem;--gap:1.5rem;--section:3rem;--end:4rem;--intro-min:15.5rem;--intro-pad:1.75rem;--art-height:10.9375rem;--mast-row:4.5rem;--crest:2.75rem;--pad-card:1.25rem;--directory-columns:3;--rank-columns:3;--foot-pad:2.25rem 0 1.5rem}}
+@media(min-width:64rem){:root{--edge:2.5rem;--section:3.5rem;--end:4.5rem;--directory-columns:4}}
+@media(min-width:75rem){:root{--edge:3rem;--gap:2rem;--section:4rem;--end:5rem;--intro-min:17.5rem;--intro-pad:2rem;--art-height:13.5rem;--mast-strip:2.25rem;--mast-row:5rem;--crest:3.25rem;--touch:2.875rem;--directory-columns:5;--gallery-columns:3;--pad-card:1.5rem;--foot-pad:3rem 0 1.5rem}}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:100%;scroll-padding-block:1rem}
+body{margin:0;background:var(--white);color:var(--ink)}
+h1,h2,h3,h4{color:var(--navy);text-wrap:balance}
+h1,h2,h3,h4,p,li,dd,summary,a{overflow-wrap:break-word}
+h2 em,h3 em,h4 em{font-style:normal;color:inherit}
+strong,b{font-weight:600}
+:where(input,select,textarea){font:400 1rem/1.5 var(--sans);min-height:3rem;padding:.75rem 1rem}
+:where(button){font:inherit}
+a{text-underline-offset:.18em}
+p a,dd a{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--focus,var(--navy));outline-offset:3px}
+:where([lang="kn"],[lang="kn"] *){font-family:"Noto Sans Kannada",Tunga,sans-serif}
+[lang="kn"]{font-family:"Noto Sans Kannada",Tunga,sans-serif;font-style:normal;letter-spacing:normal;line-height:1.65;text-transform:none}
+:where(.shell,.wrap,.common-top-wrap,.page-banner-inner,.college-foot-wrap){width:var(--shell);max-width:none;margin-inline:auto}
+:where(.wrap .wrap){width:100%}
+#main .wrap{width:var(--shell);max-width:none;margin-inline:auto}
+#main .wrap .wrap{width:100%}
+#main .section{padding-block:var(--section) 0}
+#main>section:not(.hero,.shared-page-banner,.home-links,.home-honours,.principal,.about-history,.about-timeline,.about-leadership,.ncte-help){scroll-margin-block:.75rem}
+#main p:not([class]){max-inline-size:68ch}
+.page-banner-summary,#main .hero-copy>p:not(.eyebrow){max-inline-size:52ch}
+.prose p+p,.about-history-copy p+p{margin-block-start:1rem}
+.numeric,.t-figure,.exam-score,.exam-medal,.exam-corner,.rank-text small,[href^="tel:"],td{font-variant-numeric:lining-nums tabular-nums}
+#main :is(.button,.page-banner-primary,.academics-primary,.college-directions,.ncte-download){display:inline-flex;min-block-size:var(--touch);align-items:center;justify-content:center;gap:.5rem;padding:.625rem 1.125rem;background:var(--navy);color:var(--white);border-radius:6px;white-space:normal;text-decoration:none;min-inline-size:0}
+#main :is(.button,.page-banner-primary,.academics-primary,.college-directions,.ncte-download):hover{background:var(--hover)}
+:is(.campus-filters,.academics-tabs){display:flex;flex-wrap:wrap;gap:.25rem .5rem}
+:is(.campus-filters,.academics-tabs) button{min-block-size:2.75rem;min-inline-size:0;padding:.625rem .875rem;border-bottom:2px solid transparent;border-radius:0}
+:is(.campus-filters [aria-pressed=true],.academics-tabs [aria-selected=true]){border-bottom-color:var(--gold-text);color:var(--gold-text)}
+:is(.lightbox,.ncte-toolbar,.ncte-full) button{min-inline-size:2.75rem;min-block-size:2.75rem;height:auto;border-color:var(--control)}
+:is(.lightbox,.principal,.about-timeline,.faculty-principal,.home-links){--focus:var(--gold-light);background-color:var(--navy);color:var(--inverse)}
+:is(.principal,.faculty-principal) h2{color:var(--white)}
+.card,.panel{box-shadow:none;border-color:var(--line);border-radius:12px}
+.panel{padding:var(--pad-card)}
+.faq-item summary{min-height:2.75rem}
+.faq-item>div{max-inline-size:68ch}
+table{border-collapse:collapse}
+:is(td,th){padding-block:.75rem}
+th{font-weight:600;text-align:start}
+
+/* Layout adapters keep the existing page sections and assets. */
+#main .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:var(--gap);padding:var(--intro-pad) 0;min-height:0;height:auto;align-items:center}
+#main .hero-copy{display:block;padding:0}
+#main .hero h1{margin:.5rem 0 .75rem;white-space:normal;color:var(--navy);text-wrap:balance}
+#main .hero h1 :is(span,em){white-space:normal;display:inline}
+#main .hero h1 em{position:relative}
+#main .hero h1 em::after{border-color:var(--gold-rule)}
+#main .hero-copy>p:not(.eyebrow){margin:1rem 0 0;color:var(--ink)}
+#main .hero-copy .actions{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:1.5rem 0 0}
+#main .hero-copy .home-secondary{display:inline-flex;align-items:center;min-height:var(--touch);white-space:normal}
+#main .home-hero-photo{width:100%;height:auto;aspect-ratio:auto;max-height:none;margin:0}
+#main .home-hero-photo img{width:100%;height:auto;max-height:26rem;object-fit:contain}
+#main .home-links,#main .principal{width:var(--shell);margin-inline:auto;background:var(--navy)}
+#main .shortcut-grid{gap:0;margin-block:0;padding-inline:0}
+#main .shortcut-grid a{min-height:2.75rem;padding:.75rem 1rem;min-width:0}
+#main .shortcut-grid :is(em,strong){white-space:normal}
+#main .shortcut-grid em{color:var(--inverse)}
+#main .honours-board{padding:var(--section) 0 0}
+#main .honours-summary{flex-wrap:wrap;margin-block-end:1.5rem}
+#main :is(.rank-slide,.exam-cohort){min-width:0}
+#main .rank-slide{padding:var(--pad-card)}
+#main :is(.honours-groups,.exam-cohorts){grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+#main :is(.rank-slide,.exam-cohort) ol{grid-template-columns:repeat(var(--rank-columns),minmax(0,1fr));gap:var(--gap)}
+#main .rank-text{min-height:0;padding:.75rem;white-space:normal}
+#main .rank-text span{white-space:normal;overflow-wrap:break-word}
+#main .result-stat{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;white-space:normal;max-width:100%}
+#main .result-stat b{font:inherit}
+#main section.section.two-col{padding:var(--section) 0 0;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+#main :is(.prose,.home-gallery-title) h2,#main .principal h2{white-space:normal;padding-inline:0}
+#main .principal{margin-block-start:var(--section);padding:var(--pad-card)}
+#main .principal .two-col{width:100%;min-height:0;padding:0;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+#main .principal .home-quote-copy{margin:.75rem 0 0}
+#main .principal p:not(.eyebrow){color:var(--inverse);max-inline-size:68ch}
+#main .home-gallery-title{flex-wrap:wrap}
+#main :is(.home-gallery,.campus-photos,.facilities-gallery){grid-template-columns:repeat(var(--gallery-columns),minmax(0,1fr));gap:var(--gap)}
+#main .home-gallery{margin-block-start:1.5rem}
+#main :is(.home-gallery .gallery-tile,.campus-photo,.facility-photo){aspect-ratio:3/2}
+#main :is(.campus-photo,.facility-photo) img{object-fit:cover}
+#main :is(.campus-events,.facilities-gallery,.faculty-content,.exam-results,.ncte-records,.academics-grid,.college-contact-details){padding-block:var(--section) 0}
+#main :is(.academics-grid,.college-contact-details,.ncte-records,.faq-layout,.about-history-grid){grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+#main :is(.academics-admission,.college-visit,.college-call){min-width:0;max-width:none;padding:var(--pad-card)}
+#main :is(.academics-heading,.campus-events-head,.exam-year-heading){flex-wrap:wrap;column-gap:.75rem;min-height:0}
+#main .academics-heading svg{width:1.75rem;height:1.75rem}
+#main .academics-year li{min-height:2.75rem;grid-template-columns:2rem minmax(0,1fr);column-gap:.5rem;padding:.5rem .75rem}
+#main .academics-actions{flex-wrap:wrap;gap:.5rem 1rem}
+#main :is(.about-person,.faculty-person){min-width:0;overflow-wrap:break-word;padding:0}
+#main :is(.about-people,.faculty-people,.faculty-support .faculty-people){display:grid;grid-template-columns:repeat(var(--directory-columns),minmax(0,1fr));width:100%;gap:var(--gap)}
+#main .faculty-support .faculty-person:last-child{grid-column:auto}
+#main :is(.about-person,.faculty-person) h3{margin:.5rem 0 .25rem;max-width:none;min-block-size:var(--profile-name-min,0);text-wrap:balance}
+#main :is(.about-founder img,.about-portrait-frame,.faculty-person img){inline-size:var(--portrait,6rem);block-size:var(--portrait,6rem);max-inline-size:100%;margin-inline:auto}
+#main .about-portrait-frame img{width:100%;height:100%;object-fit:contain}
+#main .faculty-principal{display:grid;grid-template-columns:1fr;gap:var(--gap);padding:var(--pad-card);background:var(--navy)}
+#main .faculty-principal-photo{padding:0}
+#main .faculty-principal-photo img{width:6.5rem}
+#main .faculty-principal-copy{padding-left:1.25rem}
+#main :is(.faculty-group,.exam-year+.exam-year,.college-map,.ncte-help){margin-block-start:var(--section)}
+#main .about-timeline{background:var(--navy)}
+#main .about-history-grid,#main .about-leadership-inner{padding:var(--section) 0}
+#main .about-history-lead{padding:0}
+#main .about-history-lead img{max-width:100%;margin:0}
+#main .about-history-copy{margin:0;padding-inline:1rem 0}
+#main .about-timeline li{white-space:normal}
+#main .about-leadership-inner>p:not(.about-eyebrow){margin:.75rem 0 1.5rem}
+#main .exam-year-heading h2,#main .exam-document h3{white-space:normal}
+#main .exam-documents{grid-template-columns:minmax(0,1fr);gap:var(--gap)}
+#main .exam-document{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem .75rem;padding:var(--pad-card);background:var(--ivory)}
+#main .exam-links{grid-column:2;flex-wrap:wrap;justify-content:flex-start;gap:.25rem 1rem;border:0;margin:0;padding:0}
+#main .exam-links a,#main .exam-jumps a{min-height:2.75rem;display:inline-flex;align-items:center}
+#main .exam-jumps{flex-wrap:wrap}
+#main .exam-award{padding:.5rem 1.5rem;color:var(--gold-text)}
+#main .exam-score{background:var(--navy);color:var(--white)}
+#main .exam-score b{color:var(--gold-light)}
+#main .campus-events-head{align-items:flex-start;margin-block-end:1.5rem}
+#main .college-call dl>div{column-gap:.5rem;grid-template-columns:minmax(0,41%) minmax(0,1fr)}
+#main .college-call dd a,#main .college-map-fallback{overflow-wrap:anywhere}
+#main .college-map iframe{min-height:20rem}
+#main .ncte-toolbar{display:flex;flex-wrap:wrap;gap:.5rem;padding:.5rem}
+#main .ncte-status{order:-1;flex:1 0 100%;white-space:normal}
+#main .ncte-toolbar .ncte-download{margin:0}
+#main .ncte-entry{grid-template-columns:2rem minmax(2rem,auto) minmax(0,1fr) auto;min-height:2.75rem;gap:.5rem;padding:.5rem}
+#main .ncte-index-heading{flex-wrap:wrap;gap:.25rem}
+#main .ncte-index-heading>span{white-space:normal}
+#main .college-word-sources{margin-block-start:1rem;padding-block-end:0}
+@media(min-width:22.5rem){:root{--profile-name-min:2lh}}
+@media(min-width:48rem){:root{--portrait:7rem}#main .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(min-width:64rem){
+ #main :is(.academics-grid,.college-contact-details,.faq-layout,.about-history-grid){grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main .ncte-records{grid-template-columns:minmax(0,35fr) minmax(0,65fr)}
+ #main .exam-documents{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main section.section.two-col,#main .principal .two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main .faculty-principal{grid-template-columns:auto minmax(0,1fr) minmax(0,22%);align-items:center}
+ #main .faculty-principal-photo img{width:9.5rem}
+}
+@media(min-width:75rem){
+ :root{--portrait:8rem}
+ #main :is(.honours-groups,.exam-cohorts){grid-template-columns:repeat(2,minmax(0,1fr))}
+ #main :is(.rank-slide,.exam-cohort) ol{gap:1rem}
+}
+@media(max-width:47.99rem){
+ #main .hero .hero-grid{padding-top:1.5rem}
+ #main .home-hero-photo img{max-height:15rem}
+ #main .shortcut-grid{grid-template-columns:1fr}
+ #main .shortcut-grid a+a{border-left:0;border-top:1px solid var(--divider)}
+ #main .faculty-book,#main .principal .campus-outline{display:block;max-width:min(100%,12rem);height:auto;justify-self:center}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+.t-display,#main .hero h1 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.03em; font-size: 2.5rem; line-height: 1.1; }
+.t-title,.page-banner-copy h1 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.025em; font-size: 2.125rem; line-height: 1.1471; }
+.t-section,main h2 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; font-size: 1.75rem; line-height: 1.2143; }
+.t-subhead,main h3,.academics-heading { font-family: var(--serif); font-weight: 600; letter-spacing: -0.015em; font-size: 1.4375rem; line-height: 1.2609; }
+.t-card,.facility-item h2,.faculty-person h3,.about-person h3,.exam-document h3,.rank-text b,.exam-score b,.shortcut-grid strong { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; font-size: 1.1875rem; line-height: 1.3158; }
+.t-lead,.page-banner-summary,.hero-copy>p:not(.eyebrow),.campus-events-head p,.about-leadership-inner>p:not(.about-eyebrow) { font-family: var(--sans); font-weight: 400; letter-spacing: 0em; font-size: 1.0625rem; line-height: 1.5294; }
+.t-body,body,.prose p,.about-history-copy,.academics-year li,.academics-docs li { font-family: var(--sans); font-weight: 400; letter-spacing: 0em; font-size: 1rem; line-height: 1.625; }
+.t-data,td,th,.exam-score span,.rank-text span,.faculty-person p,.about-timeline span,dd,.exam-notes { font-family: var(--sans); font-weight: 400; letter-spacing: 0em; font-size: 0.9375rem; line-height: 1.4667; }
+.t-nav,.common-top-nav a { font-family: var(--sans); font-weight: 600; letter-spacing: 0em; font-size: 1rem; line-height: 1.5; }
+.t-action,#main .button,.common-top-menu,.page-banner-actions a,.campus-filters button,.academics-tabs button,.academics-actions a,.college-directions,.ncte-toolbar,.ncte-download,.ncte-entry,.ncte-full button,.exam-jumps a,.exam-links a,.home-secondary,.text-link,.college-foot-directions { font-family: var(--sans); font-weight: 600; letter-spacing: 0em; font-size: 0.9375rem; line-height: 1.4; }
+.t-label,label,.about-person p,.faculty-person .faculty-role,.faculty-principal-role,.college-call dt,.faq-item summary { font-family: var(--sans); font-weight: 600; letter-spacing: 0em; font-size: 0.9375rem; line-height: 1.4667; }
+.t-meta,.page-banner-breadcrumb,figcaption,.ncte-index-heading>span,.shortcut-grid em,.lightbox-head,.college-map-fallback { font-family: var(--sans); font-weight: 500; letter-spacing: 0em; font-size: 0.875rem; line-height: 1.5; }
+.t-eyebrow,.eyebrow,.about-eyebrow,.faculty-lead-label { font-family: var(--sans); font-weight: 600; letter-spacing: 0.1em; font-size: 0.75rem; line-height: 1.4167; }
+.t-figure,.about-timeline strong,#main .result-stat strong,#main .exam-award strong { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; font-size: 2rem; line-height: 1.1875; }
+.t-brand,.common-top-brand strong,.college-foot-brand strong { font-family: var(--serif); font-weight: 600; letter-spacing: -0.015em; font-size: 1.125rem; line-height: 1.2222; }
+.t-location,.common-top-brand small,.college-foot-brand small { font-family: var(--sans); font-weight: 600; letter-spacing: 0.14em; font-size: 0.625rem; line-height: 1.4; }
+.t-foot-title,.common-site-footer h2 { font-family: var(--serif); font-weight: 600; letter-spacing: 0em; font-size: 1.1875rem; line-height: 1.3158; }
+.t-foot,.common-site-footer { font-family: var(--sans); font-weight: 400; letter-spacing: 0em; font-size: 0.9375rem; line-height: 1.5333; }
+.t-fine,.common-top-strip,.common-top-context,.college-foot-end { font-family: var(--sans); font-weight: 500; letter-spacing: 0em; font-size: 0.8125rem; line-height: 1.4615; }
+@media (min-width: 48rem) {
+  .t-display,#main .hero h1 { font-size: 3.25rem; line-height: 1.0769; }
+  .t-title,.page-banner-copy h1 { font-size: 2.75rem; line-height: 1.1136; }
+  .t-section,main h2 { font-size: 2rem; line-height: 1.1875; }
+  .t-subhead,main h3,.academics-heading { font-size: 1.5625rem; line-height: 1.24; }
+  .t-card,.facility-item h2,.faculty-person h3,.about-person h3,.exam-document h3,.rank-text b,.exam-score b,.shortcut-grid strong { font-size: 1.25rem; line-height: 1.3; }
+  .t-lead,.page-banner-summary,.hero-copy>p:not(.eyebrow),.campus-events-head p,.about-leadership-inner>p:not(.about-eyebrow) { font-size: 1.125rem; line-height: 1.5556; }
+  .t-body,body,.prose p,.about-history-copy,.academics-year li,.academics-docs li { font-size: 1.0625rem; line-height: 1.6471; }
+  .t-data,td,th,.exam-score span,.rank-text span,.faculty-person p,.about-timeline span,dd,.exam-notes { font-size: 0.9375rem; line-height: 1.5333; }
+  .t-nav,.common-top-nav a { font-size: 1rem; line-height: 1.5; }
+  .t-action,#main .button,.common-top-menu,.page-banner-actions a,.campus-filters button,.academics-tabs button,.academics-actions a,.college-directions,.ncte-toolbar,.ncte-download,.ncte-entry,.ncte-full button,.exam-jumps a,.exam-links a,.home-secondary,.text-link,.college-foot-directions { font-size: 0.9375rem; line-height: 1.4667; }
+  .t-label,label,.about-person p,.faculty-person .faculty-role,.faculty-principal-role,.college-call dt,.faq-item summary { font-size: 0.9375rem; line-height: 1.4667; }
+  .t-meta,.page-banner-breadcrumb,figcaption,.ncte-index-heading>span,.shortcut-grid em,.lightbox-head,.college-map-fallback { font-size: 0.875rem; line-height: 1.5; }
+  .t-eyebrow,.eyebrow,.about-eyebrow,.faculty-lead-label { font-size: 0.75rem; line-height: 1.4167; }
+  .t-figure,.about-timeline strong,#main .result-stat strong,#main .exam-award strong { font-size: 2.375rem; line-height: 1.1579; }
+  .t-brand,.common-top-brand strong,.college-foot-brand strong { font-size: 1.3125rem; line-height: 1.2381; }
+  .t-location,.common-top-brand small,.college-foot-brand small { font-size: 0.6875rem; line-height: 1.3636; }
+  .t-foot-title,.common-site-footer h2 { font-size: 1.25rem; line-height: 1.3; }
+  .t-foot,.common-site-footer { font-size: 0.9375rem; line-height: 1.5333; }
+  .t-fine,.common-top-strip,.common-top-context,.college-foot-end { font-size: 0.8125rem; line-height: 1.4615; }
+}
+@media (min-width: 75rem) {
+  .t-display,#main .hero h1 { font-size: 4.25rem; line-height: 1.0588; }
+  .t-title,.page-banner-copy h1 { font-size: 3.375rem; line-height: 1.1111; }
+  .t-section,main h2 { font-size: 2.375rem; line-height: 1.1579; }
+  .t-subhead,main h3,.academics-heading { font-size: 1.75rem; line-height: 1.2143; }
+  .t-card,.facility-item h2,.faculty-person h3,.about-person h3,.exam-document h3,.rank-text b,.exam-score b,.shortcut-grid strong { font-size: 1.3125rem; line-height: 1.2857; }
+  .t-lead,.page-banner-summary,.hero-copy>p:not(.eyebrow),.campus-events-head p,.about-leadership-inner>p:not(.about-eyebrow) { font-size: 1.1875rem; line-height: 1.5263; }
+  .t-body,body,.prose p,.about-history-copy,.academics-year li,.academics-docs li { font-size: 1.0625rem; line-height: 1.6471; }
+  .t-data,td,th,.exam-score span,.rank-text span,.faculty-person p,.about-timeline span,dd,.exam-notes { font-size: 1rem; line-height: 1.5; }
+  .t-nav,.common-top-nav a { font-size: 0.9375rem; line-height: 1.4667; }
+  .t-action,#main .button,.common-top-menu,.page-banner-actions a,.campus-filters button,.academics-tabs button,.academics-actions a,.college-directions,.ncte-toolbar,.ncte-download,.ncte-entry,.ncte-full button,.exam-jumps a,.exam-links a,.home-secondary,.text-link,.college-foot-directions { font-size: 1rem; line-height: 1.375; }
+  .t-label,label,.about-person p,.faculty-person .faculty-role,.faculty-principal-role,.college-call dt,.faq-item summary { font-size: 0.9375rem; line-height: 1.4667; }
+  .t-meta,.page-banner-breadcrumb,figcaption,.ncte-index-heading>span,.shortcut-grid em,.lightbox-head,.college-map-fallback { font-size: 0.875rem; line-height: 1.5; }
+  .t-eyebrow,.eyebrow,.about-eyebrow,.faculty-lead-label { font-size: 0.8125rem; line-height: 1.3846; }
+  .t-figure,.about-timeline strong,#main .result-stat strong,#main .exam-award strong { font-size: 2.75rem; line-height: 1.1364; }
+  .t-brand,.common-top-brand strong,.college-foot-brand strong { font-size: 1.5rem; line-height: 1.2083; }
+  .t-location,.common-top-brand small,.college-foot-brand small { font-size: 0.6875rem; line-height: 1.3636; }
+  .t-foot-title,.common-site-footer h2 { font-size: 1.3125rem; line-height: 1.2857; }
+  .t-foot,.common-site-footer { font-size: 0.9375rem; line-height: 1.6; }
+  .t-fine,.common-top-strip,.common-top-context,.college-foot-end { font-size: 0.8125rem; line-height: 1.5385; }
+}
+
+/* A component role takes precedence over a generic heading. */
+#main .result-stat strong,#main .exam-award strong{color:var(--gold-text);font-variant-numeric:tabular-nums}
+:where(em){font-style:normal}
+main em{font-style:normal}
+main h1 em{font-style:italic;font-family:var(--serif);font-weight:600}
+#main .hero h1 em{font-size:inherit;line-height:inherit;letter-spacing:inherit}
+main [lang="kn"]{font-family:"Noto Sans Kannada",Tunga,sans-serif;font-style:normal;line-height:1.65;letter-spacing:normal}
+:where(.t-eyebrow,.t-location,.eyebrow,.about-eyebrow,.faculty-lead-label){text-transform:uppercase}
+#main .principal .home-quote-copy p{font:italic 600 1.25rem/1.4 var(--serif)}
+#main :is(.exam-medal,.exam-corner,.portrait-medal){font:600 .9375rem/1 var(--serif);font-variant-numeric:tabular-nums}
+#main .exam-corner{background:var(--gold-text)}
+#main .exam-medal{background:var(--gold-text)}
+#main .exam-award{font:600 1rem/1.375 var(--sans)}
+#main .ncte-chevron{font-size:1.25rem}
+#main .faculty-principal-role{font-size:1rem}
+#main .faculty-principal a{color:var(--gold-light)}
+#main .exam-score,#main .rank-text{font-variant-numeric:tabular-nums}
+#main .hero,.home-honours,.about-leadership{background:var(--ivory)}
+main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
+@media(min-width:75rem){#main .principal .home-quote-copy p{font-size:1.5rem;line-height:1.3333}}
+
+
+/* Preserve the hero photo in normal flow and keep shells from being applied twice. */
+#main .home-hero-photo img{position:static}
+#main .home-links .shortcut-grid{width:100%}
+#main .college-word-sources .ncte-word{color:var(--navy)}
+#main .college-word-sources summary{font-weight:600;padding-block:.5rem;cursor:pointer}
+#main .college-word-sources a{color:var(--navy);text-decoration:underline}
+#main .exam-score strong{color:var(--gold-light)}
+#main :is(.exam-medal,.portrait-medal){transform:translate(-50%,-50%);left:clamp(16%,var(--exam-x,var(--medal-x,50%)),84%)}
+#main .home-honours .rank{box-shadow:none}
+#main .home-honours .rank-foot a{font-family:var(--sans);font-weight:600}
+#main .result-stat b,.exam-award :is(b,strong){font-variant-numeric:tabular-nums}
+#main .home-gallery-title h2,#main .principal h2{margin-block-end:0}
+#main .principal h2::before{content:none}
+#main :is(.college-visit h2,.college-call h2,.ncte-index h2,.academics-heading)::after{max-width:100%}
+@media(min-width:75rem) and (max-width:83.5rem){
+ #main .honours-groups{grid-template-columns:minmax(0,1fr)}
+}
+#main .campus-filters button[aria-pressed=true]{background:var(--ivory);color:var(--gold-text);border-bottom-color:var(--gold-text)}
+#main .rank-text b,#main .exam-score b{font-weight:600}
+#main .honours-summary .result-stat{padding:.25rem .75rem}
+#main .exam-award{min-width:0;min-height:4rem}
+#main .home-honours .result-stat{background:var(--ivory);border:1px solid var(--gold-rule);color:var(--navy)}
+#main .campus-photos{padding-inline:0}
+#main .campus-events-head{padding-inline:0}
+#main .exam-photo img{object-position:center top}
+#main .about-person h3{min-block-size:0}
+@media(min-width:22.5rem){
+ #main .about-person{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:.25rem}
+ #main .about-person p{margin:0}
+}
+#main .facility-photo img{width:100%;height:100%;aspect-ratio:auto}
+#main .section:has(.home-gallery){padding-inline:0}
+#main .home-honours{padding-bottom:1rem}
+#main .home-honours .rank-foot a{min-height:2.75rem;display:inline-flex;align-items:center}
+#main .principal .eyebrow{padding-inline:0}
+:is(.common-top-brand,.college-foot-brand) span{min-width:0}
+:is(.common-top-brand,.college-foot-brand) strong{overflow-wrap:anywhere}
+:is(.common-top-brand,.college-foot-brand) small{overflow-wrap:anywhere}
+#main :is(h1,h2,h3,p,summary,li,dd,.ncte-download,.exam-links a){overflow-wrap:anywhere}
+#main .academics-thresholds p{min-width:0;padding-inline:.5rem}
+#main .ncte-toolbar svg{flex:none}
+#main .ncte-entry>span{min-width:0;overflow-wrap:anywhere}
+#main .ncte-download{max-width:100%}
+#main .ncte-zoom{display:flex;flex-wrap:wrap;min-width:0}
+@media(min-width:75rem){#main .home-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#main .shortcut-grid a>span:not(.shortcut-icon){min-width:0;overflow-wrap:anywhere}
+#main .exam-links a{white-space:normal;max-width:100%;min-width:0}
+#main .exam-links a span{flex:none}
+#main .exam-award{flex:0 1 auto;max-inline-size:100%}
+#main .college-directions{max-inline-size:100%;overflow-wrap:anywhere}
+#main .college-directions span{flex:none}
+@media(max-width:47.99rem){
+ #main .college-directions{display:flex;inline-size:fit-content;padding-inline:min(1.125rem,5vw)}
+}
