@@ -85,3 +85,5 @@
 .ncte-explore>div{grid-auto-flow:column;grid-template-rows:repeat(4,auto)}
 @media(max-width:650px){.ncte-explore>div{grid-auto-flow:row;grid-template-rows:none}}
 }
+
+.ncte-approval-reference{grid-column:1/-1;overflow-wrap:anywhere;scroll-margin-top:1rem}
