@@ -323,3 +323,9 @@ main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
  clip-path:polygon(0 0,100% 0,100% 100%,50% 79%,0 100%);
  filter:drop-shadow(0 1px 1px #80561480);
 }
+/* Center an unpaired card only in the existing two-column phone layout. */
+@media(min-width:22.5rem) and (max-width:47.99rem){
+ #main :is(.rank-slide,.exam-cohort) ol>li:last-child:nth-child(odd):not(:first-child){
+  grid-column:1/-1;justify-self:center;inline-size:calc((100% - var(--gap))/2);
+ }
+}
