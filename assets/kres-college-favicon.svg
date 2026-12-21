@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64" width="64" height="64">
+<title>K.R.E.S. D.Ed College, Ainapur</title>
+<g id="half">
+<g fill="#BF913E">
+<path d="M28 54C6 50 1 24 15 11" fill="none" stroke="#BF913E" stroke-width="1.5"/>
+<path d="M12 15Q12 9 20 7Q19 13 12 15M9 21Q4 17 8 11Q11 15 9 21M9 22Q10 15 16 15Q15 20 9 22M7 30Q1 27 3 20Q8 24 7 30M7 31Q7 24 13 23Q13 28 7 31M9 39Q2 38 1 31Q7 32 9 39M10 39Q6 34 12 31Q14 35 10 39M15 47Q7 48 4 41Q11 41 15 47M16 47Q11 44 14 39Q18 41 16 47M25 54Q17 58 10 51Q18 49 25 54M25 54Q18 52 19 46Q24 47 25 54"/>
+</g>
+<path transform="translate(3.56 0) scale(.89 1)" fill="#102B49" d="M17 18Q24 15 31 20V39Q25 34 17 36ZM14 23H15.5V38Q25 36 32 41V45Q25 39 14 41Z"/>
+</g>
+<use xlink:href="#half" transform="translate(64 0) scale(-1 1)"/>
+</svg>
