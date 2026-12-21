@@ -412,7 +412,7 @@ body,.brand b{font-family:Jakarta,system-ui,sans-serif}h1,h2,h3{font-family:Lora
 
 
 /* More room around the Rooted in Ainapur photo and story. */
-.blue-reference-home section.section.two-col:has(.campus-img) .campus-img img{height:auto;aspect-ratio:1.86;object-fit:contain;object-position:center;background:#fbfbfb}
+.blue-reference-home section.section.two-col:has(.campus-img) .campus-img img{height:auto;aspect-ratio:1.86;object-fit:cover;object-position:50% 53%}
 .blue-reference-home section.section.two-col:has(.campus-img) .prose{padding-block:7px}
 @media(min-width:881px){.blue-reference-home section.section.two-col:has(.campus-img){padding-top:calc(25 * var(--u));padding-bottom:calc(34 * var(--u))}}
 @media(max-width:680px){.blue-reference-home section.section.two-col:has(.campus-img){row-gap:13px}.blue-reference-home section.section.two-col:has(.campus-img) .prose{padding-block:5px 0}}
