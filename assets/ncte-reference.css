@@ -45,8 +45,6 @@
 .ncte-help{background:#f8f2e7}
 .ncte-help>.wrap{display:flex;justify-content:center;align-items:center;gap:calc(16 * var(--nu));padding:calc(15 * var(--nu)) 0;}.ncte-help-line{height:2px;background:#c39432;width:calc(44 * var(--nu))}
 .ncte-help a{display:flex;align-items:center;gap:calc(12 * var(--nu));text-decoration:none}
-.ncte-full{position:fixed;max-width:min(860px,95vw);max-height:94dvh;background:#f8fafc;border:1px solid #a6b3c7;border-radius:8px;padding:12px;margin:auto;color:var(--ncte-ink)}
-.ncte-full::backdrop{background:#021124bc}.ncte-full>div{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:8px}.ncte-full button{;min-width:42px;min-height:42px;cursor:pointer}.ncte-full img{max-height:76dvh;max-width:100%;margin:auto;object-fit:contain}
 .ncte-reference-page footer{background:var(--ncte-navy);color:#fcfcff;margin-top:calc(13 * var(--nu));border-top:calc(4 * var(--nu)) solid #daaa4f;padding:calc(24 * var(--nu)) 0 calc(33 * var(--nu))}
 .ncte-footer-grid{display:grid;grid-template-columns:36% 36.5% 27.5%;gap:0}
 .ncte-footer-grid>div+div{border-left:1px solid #d6ae55;padding-left:calc(44 * var(--nu))}

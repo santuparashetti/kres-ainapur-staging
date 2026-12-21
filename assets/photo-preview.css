@@ -1,0 +1,62 @@
+.photo-preview {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  inline-size: min(54rem, calc(100% - 1.5rem));
+  max-inline-size: none;
+  max-block-size: calc(100dvh - 1.5rem);
+  padding: 0;
+  border: 1px solid #65809a;
+  border-radius: .75rem;
+  background: var(--navy);
+  color: var(--inverse);
+  --focus: var(--gold-light);
+  box-shadow: 0 1rem 3rem #06122270;
+}
+.photo-preview[open] {display: grid; grid-template-rows: auto minmax(0, 1fr) auto;}
+.photo-preview::backdrop {background: #091324df;}
+.photo-preview-head, .photo-preview-nav {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .125rem .625rem;
+  font: 600 .875rem/1.3 var(--sans);
+}
+.photo-preview-head {justify-content: space-between; padding-inline-start: 1rem;}
+.photo-preview-nav {justify-content: center; font-variant-numeric: tabular-nums;}
+.photo-preview-nav span {min-inline-size: 5ch; text-align: center;}
+.photo-preview-stage {min-block-size: 0; padding-inline: .5rem; background: #081c30;}
+.photo-preview-stage img {
+  inline-size: auto;
+  block-size: auto;
+  max-inline-size: 100%;
+  max-block-size: min(76dvh, calc(100dvh - 7.5rem), 42rem);
+  margin-inline: auto;
+  object-fit: scale-down;
+}
+.photo-preview button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.75rem;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  position: relative;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+  isolation: isolate;
+}
+.photo-preview button::before {
+  content: "";
+  position: absolute;
+  inset: .375rem;
+  border: 1px solid #7490a9;
+  border-radius: .375rem;
+  background: #183a58;
+  z-index: -1;
+}
+.photo-preview button:is(:hover, :focus-visible)::before {background: #284e70; border-color: var(--gold-light);}
+.photo-preview button:focus-visible {outline-offset: -3px;}
+.photo-preview svg {width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;}

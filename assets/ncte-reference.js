@@ -7,7 +7,7 @@
  const status = viewer.querySelector('.ncte-status'), download = viewer.querySelector('.ncte-download');
  const prev = viewer.querySelector('[data-step="-1"]'), next = viewer.querySelector('[data-step="1"]');
  const out = viewer.querySelector('[data-zoom="-1"]'), into = viewer.querySelector('[data-zoom="1"]');
- const expand = viewer.querySelector('[data-expand]'), dialog = document.querySelector('.ncte-full');
+ const expand = viewer.querySelector('[data-expand]');
  let index = 0, scale = 1;
  const setScale = n => {
    scale = Math.max(.75, Math.min(2.75, n));
@@ -36,18 +36,14 @@
  next.addEventListener('click', () => show(index+1));
  out.addEventListener('click', () => setScale(scale-.25));
  into.addEventListener('click', () => setScale(scale+.25));
- if (dialog && dialog.showModal) {
-   expand.disabled = false;
-   expand.addEventListener('click', () => {
-     dialog.querySelector('[data-full-scan]').src = scan.src;
-     dialog.querySelector('[data-full-scan]').alt = scan.alt;
-     dialog.querySelector('[data-full-label]').textContent = status.textContent;
-     dialog.showModal();
-   });
-   dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
- } else {
-   expand.disabled = false; expand.addEventListener('click', () => location.href = scan.src);
- }
+ expand.disabled = false;
+ expand.addEventListener('click', () => {
+   if (!window.kresImagePreview) { location.href = scan.src; return; }
+   const items = entries.map((entry, i) => ({
+     src: entry.href, alt: 'Scan ' + (i + 1) + ': ' + entry.dataset.label
+   }));
+   window.kresImagePreview.open('NCTE records', items, index, expand);
+ });
  viewer.addEventListener('keydown', e => {
    if (e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement || e.altKey || e.ctrlKey || e.metaKey) return;
    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(index + (e.key === 'ArrowRight' ? 1 : -1)); }
