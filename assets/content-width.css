@@ -1,0 +1,56 @@
+/* Use the existing homepage frame, without changing banners, navigation or the footer. */
+:root{--college-content-width:92%}
+@media(min-width:881px){
+ :root{--college-content-width:min(67.6vw,1120px)}
+ .blue-reference-home{--frame:var(--college-content-width)}
+}
+body:not(.blue-reference-home) #main .wrap:not(.wrap .wrap){
+ width:var(--college-content-width);
+ max-width:none;
+ margin-inline:auto;
+}
+#main .academics-grid{transform:none}
+/* The narrower frame needs the same small-screen reflow even on some desktop viewports. */
+@media(min-width:881px) and (max-width:1220px){
+ #main .academics-grid{grid-template-columns:1fr;gap:20px}
+ #main .academics-admission{max-width:none}
+ #main .college-contact-details{gap:20px}
+ #main .college-visit{padding-inline:21px}
+ #main .college-call dt{gap:8px}
+ #main .college-call dd a{overflow-wrap:anywhere}
+ #main .ncte-records{grid-template-columns:1fr}
+ #main .ncte-index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ #main .ncte-entry{padding-left:8px;gap:7px}
+ #main .faculty-people{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #main .exam-documents{grid-template-columns:1fr;gap:10px}
+}
+@media(min-width:1221px) and (max-width:1500px){
+ #main .academics-grid{gap:26px}
+ #main .academics-heading{font-size:clamp(1.55rem,2.25vw,2rem)}
+ #main .academics-admission{padding-inline:20px}
+ #main .academics-thresholds p{padding-left:15px}
+ #main .exam-document{padding-inline:13px;gap:9px}
+ #main .exam-document h3{font-size:1.05rem}
+ #main .exam-links{padding-left:8px;gap:7px;font-size:.78rem}
+ #main .ncte-entry{padding-inline:7px;gap:7px}
+}
+@media(max-width:430px){
+ #main .exam-document{gap:8px;padding-inline:10px}
+ #main .exam-links{gap:6px;padding-left:7px;font-size:.72rem}
+}
+@media(min-width:701px) and (max-width:880px){
+ #main .exam-documents{grid-template-columns:1fr;gap:10px}
+}
+@media(min-width:1040px) and (max-width:1220px){
+ #main .academics-grid{grid-template-columns:44% minmax(0,1fr);gap:20px}
+ #main .academics-heading{font-size:1.53rem;gap:10px}
+ #main .academics-admission{padding-inline:19px}
+ #main .academics-thresholds p{padding-left:12px}
+ #main .academics-actions{gap:8px 14px}
+}
+@media(min-width:1221px){
+ #main .exam-document{padding-inline:16px;gap:12px}
+ #main .exam-document svg{width:32px;height:36px}
+ #main .exam-document h3{font-size:clamp(1.06rem,1.13vw,1.28rem)}
+ #main .exam-links{min-width:0;flex-wrap:wrap;gap:7px 15px;padding-left:10px;font-size:clamp(.76rem,.83vw,.94rem)}
+}
