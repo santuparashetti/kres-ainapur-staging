@@ -200,3 +200,66 @@ body,.brand b{font-family:Jakarta,system-ui,sans-serif}h1,h2,h3{font-family:Lora
 .college-home .principal{padding-block:12px 6px}.college-home .section.two-col{padding-block:13px}.college-home .principal .campus-outline{object-position:center bottom}
 }
 
+
+/* Reference composition remains proportional on wide desktop displays. */
+@font-face{font-family:CollegeTextItalic;src:url(fonts/lora-italic.woff) format("woff");font-style:italic;font-weight:400 700;font-display:swap}
+.college-home .hero h1,.college-home .home-honours h2,.college-home .prose h2,.college-home .home-gallery-title h2{font-family:Lora,Georgia,serif}
+.college-home .hero h1 em,.college-home .prose h2 em,.college-home .home-gallery-title h2 em,.college-home .principal h2{font-family:CollegeTextItalic,Lora,Georgia,serif}
+.college-home .hero h1{letter-spacing:-.057em}
+.college-home .hero h1 em{font-weight:665}
+.college-home .hero h1 em:after{height:.23em;border-top-width:.075em}
+.college-home .home-honours .rank-slide h2{font-family:Lora,Georgia,serif}
+.college-home .hero h1 span{white-space:nowrap}
+@media(min-width:881px){
+.college-home .wrap{width:92%;max-width:none}
+.college-home .hero-grid.wrap{width:100%;max-width:none;grid-template-columns:46% 54%}
+.college-home .hero-copy{padding-left:8.7%;padding-right:3%;padding-top:min(4.25vw,76px);padding-bottom:min(4.5vw,79px)}
+.college-home .hero h1{font-size:clamp(2.48rem,4.98vw,5.45rem);line-height:1.04;margin-top:min(2.65vw,46px)}
+.college-home .hero h1 em{font-size:1.18em}
+.college-home .hero-copy>p:not(.eyebrow){font-size:clamp(.76rem,1.44vw,1.26rem);margin-top:min(3.38vw,57px);max-width:48ch}
+.college-home .hero-copy .actions{margin-top:min(2.3vw,40px)}
+.college-home .home-hero-photo{border-top-left-radius:27% 31%;border-left-width:clamp(3px,.42vw,6px);border-bottom-width:clamp(2px,.35vw,5px)}
+.college-home .home-hero-photo img{object-fit:fill}
+.college-home .brand img{width:clamp(45px,5.55vw,86px);height:clamp(37px,4.2vw,68px)}
+.college-home .brand b{font-size:clamp(1.04rem,2.22vw,2.3rem)}
+.college-home .brand small{font-size:clamp(.59rem,.98vw,.95rem)}
+.college-home .header-inner{gap:4vw}
+.college-home .site-header nav a{font-size:clamp(.65rem,1.19vw,1.17rem)}
+.college-home .site-header nav{gap:clamp(7px,1.45vw,22px)}
+.college-home .shortcut-grid a{column-gap:clamp(12px,2vw,36px)}
+.college-home .shortcut-grid .shortcut-icon{width:clamp(38px,5vw,75px);height:clamp(36px,4.7vw,70px)}
+.college-home .shortcut-icon svg{width:92%;height:92%}
+.college-home .shortcut-grid strong{font-size:clamp(1rem,2.08vw,2.15rem)}
+.college-home .shortcut-grid em{font-size:clamp(.64rem,1.21vw,1.08rem)}
+.home-honours .spotlight{padding-top:min(4.5vw,80px);padding-bottom:min(2.8vw,44px)}
+.home-honours .rank-slide h2{font-size:clamp(2rem,4.88vw,5.1rem)}
+.home-honours .rank-text b{font-size:clamp(.85rem,1.96vw,1.95rem)}
+.home-honours .rank-text span{font-size:clamp(.69rem,1.4vw,1.19rem)}
+.home-honours .result-stat{font-size:clamp(.85rem,1.82vw,1.63rem)}
+.home-honours .slide-controls button{width:clamp(36px,4.35vw,61px);height:clamp(36px,4.35vw,61px)}
+.college-home .prose h2,.home-gallery-title h2{font-size:clamp(2.1rem,4.43vw,4.7rem)}
+.college-home .prose p:not(.eyebrow),.college-home .principal .home-quote-copy p{font-size:clamp(.76rem,1.43vw,1.21rem)}
+.college-home .principal h2{font-size:clamp(1.61rem,3.56vw,3.77rem)}
+.college-home .principal .campus-outline{max-height:none}
+.college-home footer{font-size:clamp(.72rem,1.35vw,1.16rem)}
+}
+@media(max-width:680px){.college-home .hero h1{font-size:clamp(1.73rem,8.15vw,3.15rem)}}
+
+/* Local artwork is extracted from the supplied mockup; don't draw a second border around it. */
+.college-home .home-hero-photo{border:0;background:transparent;border-top-left-radius:0}
+.college-home .home-hero-photo img{object-fit:fill}
+.college-home .campus-img{background:transparent}
+.college-home .campus-img img{max-width:none;aspect-ratio:419/208;object-fit:fill}
+.college-home .principal .campus-outline{display:block;height:auto;width:100%;align-self:center}
+.college-home .hero h1 em{font-size:1.33em;letter-spacing:-.049em}
+.home-honours .rank{overflow:visible}
+.home-honours .portrait img{border-radius:7px 7px 0 0}
+.college-home .site-header .header-inner{padding-block:clamp(8px,1.25vw,19px)}
+@media(max-width:680px){
+.college-home .site-header .header-inner{padding-block:6px}
+.college-home .home-hero-photo{border-top-left-radius:clamp(62px,20vw,126px)}
+.college-home .home-hero-photo img{object-fit:cover;object-position:50% 46%}
+.college-home .hero h1 em{font-size:1.22em}
+.college-home .principal .campus-outline{max-height:116px}
+}
+.college-home .home-hero-photo{width:100%;justify-self:stretch}
