@@ -45,7 +45,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 #main p:not([class]){max-inline-size:68ch}
 .page-banner-summary,#main .hero-copy>p:not(.eyebrow){max-inline-size:52ch}
 .prose p+p,.about-history-copy p+p{margin-block-start:1rem}
-.numeric,.t-figure,.exam-score,.exam-medal,.exam-corner,.rank-text small,[href^="tel:"],td{font-variant-numeric:lining-nums tabular-nums}
 #main :is(.button,.page-banner-primary,.academics-primary,.college-directions,.ncte-download){display:inline-flex;min-block-size:var(--touch);align-items:center;justify-content:center;gap:.5rem;padding:.625rem 1.125rem;background:var(--navy);color:var(--white);border-radius:6px;white-space:normal;text-decoration:none;min-inline-size:0}
 #main :is(.button,.page-banner-primary,.academics-primary,.college-directions,.ncte-download):hover{background:var(--hover)}
 :is(.campus-filters,.academics-tabs){display:flex;flex-wrap:wrap;gap:.25rem .5rem}
@@ -243,9 +242,6 @@ main h1 em{font-style:italic;font-family:var(--serif);font-weight:600}
 main [lang="kn"]{font-family:"Noto Sans Kannada",Tunga,sans-serif;font-style:normal;line-height:1.65;letter-spacing:normal}
 :where(.t-eyebrow,.t-location,.eyebrow,.about-eyebrow,.faculty-lead-label){text-transform:uppercase}
 #main .principal .home-quote-copy p{font:italic 600 1.25rem/1.4 var(--serif)}
-#main :is(.exam-medal,.exam-corner,.portrait-medal){font:600 .9375rem/1 var(--serif);font-variant-numeric:tabular-nums}
-#main .exam-corner{background:var(--gold-text)}
-#main .exam-medal{background:var(--gold-text)}
 #main .exam-award{font:600 1rem/1.375 var(--sans)}
 #main .ncte-chevron{font-size:1.25rem}
 #main .faculty-principal-role{font-size:1rem}
@@ -264,7 +260,6 @@ main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
 #main .college-word-sources summary{font-weight:600;padding-block:.5rem;cursor:pointer}
 #main .college-word-sources a{color:var(--navy);text-decoration:underline}
 #main .exam-score strong{color:var(--gold-light)}
-#main :is(.exam-medal,.portrait-medal){transform:translate(-50%,-50%);left:clamp(16%,var(--exam-x,var(--medal-x,50%)),84%)}
 #main .home-honours .rank{box-shadow:none}
 #main .home-honours .rank-foot a{font-family:var(--sans);font-weight:600}
 #main .result-stat b,.exam-award :is(b,strong){font-variant-numeric:tabular-nums}
@@ -310,4 +305,20 @@ main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
 #main .college-directions span{flex:none}
 @media(max-width:47.99rem){
  #main .college-directions{display:flex;inline-size:fit-content;padding-inline:min(1.125rem,5vw)}
+}
+/* Shared rank ribbon, separate from the original winner photos. */
+#main :is(.rank-slide .portrait,.exam-photo){
+ position:relative;aspect-ratio:148/211;max-height:16.5rem;
+ background:var(--ivory);
+}
+#main :is(.rank-slide .portrait,.exam-photo) img{
+ display:block;width:100%;height:100%;object-fit:contain;object-position:center top;
+}
+#main .rank-ribbon{
+ position:absolute;inset:0 .4rem auto auto;display:grid;justify-items:center;
+ width:clamp(1.5rem,20%,2.5rem);height:clamp(1.9rem,18%,3rem);padding-top:.25rem;
+ color:#432c04;font:600 clamp(.95rem,1.6vw,1.4rem)/1 var(--serif);
+ background:linear-gradient(100deg,#c79939,#ebc263 14%,#ffe89a 46%,#d7a545 100%);
+ clip-path:polygon(0 0,100% 0,100% 100%,50% 79%,0 100%);
+ filter:drop-shadow(0 1px 1px #80561480);
 }
