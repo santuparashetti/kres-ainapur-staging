@@ -73,3 +73,5 @@
  .faculty-reference-page .ncte-address-line{margin-left:0}
 }
 }
+
+#main [aria-labelledby="teaching-faculty"] {--profile-name-min: 0;}
