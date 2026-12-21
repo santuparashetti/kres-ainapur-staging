@@ -1,0 +1,66 @@
+body footer.common-site-footer {
+  --foot-gold:#ffe08b;
+  --foot-navy:#0b2747;
+  --foot-unit:clamp(.78px,.060vw,1.24px);
+  margin:0;
+  min-height:0;
+  border:0;
+  color:#f9fbff;
+  background:var(--foot-navy);
+  padding:clamp(36px,5.5vw,104px) 0 clamp(30px,5vw,96px);
+  font:500 calc(23 * var(--foot-unit))/1.44 Jakarta,system-ui,sans-serif;
+  letter-spacing:0;
+}
+#college-page-top{position:absolute;top:0;left:0;width:1px;height:1px}
+.common-site-footer .college-foot-wrap{width:min(86.7%,1775px);margin-inline:auto}
+.common-site-footer .college-foot-grid{display:grid;grid-template-columns:35.1% 34.9% 30%;align-items:stretch}
+.common-site-footer .college-foot-grid>*{min-width:0}
+.common-site-footer .college-foot-identity{padding-right:calc(39 * var(--foot-unit))}
+.common-site-footer .college-foot-explore,.common-site-footer .college-foot-contact{border-left:1px solid var(--foot-gold);padding-left:calc(45 * var(--foot-unit))}
+.common-site-footer .college-foot-explore{padding-right:calc(22 * var(--foot-unit))}
+.common-site-footer .college-foot-brand{display:flex;align-items:center;gap:calc(14 * var(--foot-unit));text-decoration:none;color:inherit}
+.common-site-footer .college-foot-brand img{width:calc(121 * var(--foot-unit));height:auto;flex:none}
+.common-site-footer .college-foot-brand strong{display:block;font:700 calc(29 * var(--foot-unit))/1.17 Lora,Georgia,serif;letter-spacing:-.032em}
+.common-site-footer .college-foot-brand small{display:block;color:var(--foot-gold);font:770 calc(16 * var(--foot-unit))/1.2 Jakarta,system-ui,sans-serif;letter-spacing:.25em;margin-top:calc(8 * var(--foot-unit))}
+.common-site-footer address{display:flex;align-items:flex-start;gap:calc(19 * var(--foot-unit));border-top:1px solid var(--foot-gold);padding-top:calc(13 * var(--foot-unit));margin:calc(13 * var(--foot-unit)) 0 0;font-style:normal}
+.common-site-footer svg{width:1.2em;height:1.2em;color:var(--foot-gold);flex:none}
+.common-site-footer h2{margin:0 0 calc(18 * var(--foot-unit));font:700 calc(29 * var(--foot-unit))/1.15 Lora,Georgia,serif;color:var(--foot-gold);letter-spacing:-.027em}
+.common-site-footer .college-foot-explore ul{display:grid;grid-template-rows:repeat(4,auto);grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:calc(4 * var(--foot-unit)) calc(13 * var(--foot-unit));margin:0;padding:0;list-style:none}
+.common-site-footer .college-foot-contact>a:not(.college-foot-directions){display:flex;align-items:center;gap:calc(18 * var(--foot-unit));margin-bottom:calc(6 * var(--foot-unit));min-width:0}
+.common-site-footer .college-foot-contact>a span{overflow-wrap:anywhere}
+body .common-site-footer a{color:inherit;font-size:inherit;text-decoration:none}
+body .common-site-footer a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--foot-gold)}
+body .common-site-footer a:focus-visible{outline:2px solid var(--foot-gold);outline-offset:4px}
+body .common-site-footer .college-foot-directions{color:var(--foot-gold);display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--foot-gold);border-radius:7px;margin-top:calc(20 * var(--foot-unit));padding:calc(8 * var(--foot-unit)) calc(17 * var(--foot-unit));font:700 calc(23 * var(--foot-unit))/1.16 Lora,Georgia,serif}
+body .common-site-footer .college-foot-directions:hover{color:var(--foot-navy);background:var(--foot-gold);text-decoration:none}
+.common-site-footer .college-foot-end{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid var(--foot-gold);margin-top:calc(35 * var(--foot-unit));padding-top:calc(11 * var(--foot-unit));font-size:calc(18 * var(--foot-unit))}
+.common-site-footer .college-foot-end a{white-space:nowrap}
+.college-word-sources{padding-block:0 16px}
+@media(max-width:1120px){
+ .common-site-footer .college-foot-wrap{width:calc(100% - 44px)}
+ .common-site-footer .college-foot-identity{padding-right:17px}
+ .common-site-footer .college-foot-explore,.common-site-footer .college-foot-contact{padding-left:18px}
+ .common-site-footer .college-foot-brand img{width:63px}
+ .common-site-footer .college-foot-brand strong{font-size:1.23rem}
+ .common-site-footer .college-foot-brand small{font-size:.65rem}
+ .common-site-footer .college-foot-grid{font-size:.93rem}
+ .common-site-footer h2{font-size:1.35rem}
+ body .common-site-footer .college-foot-directions{font-size:1rem}
+}
+@media(max-width:740px){
+ body footer.common-site-footer{padding:27px 0 24px}
+ .common-site-footer .college-foot-wrap{width:calc(100% - 34px)}
+ .common-site-footer .college-foot-grid{grid-template-columns:1fr;gap:20px}
+ .common-site-footer .college-foot-identity{padding:0}
+ .common-site-footer .college-foot-explore,.common-site-footer .college-foot-contact{padding:16px 0 0;border-left:0;border-top:1px solid #e2bf648c}
+ .common-site-footer .college-foot-brand img{width:63px}
+ .common-site-footer .college-foot-brand strong{font-size:clamp(1.18rem,5.7vw,1.6rem)}
+ .common-site-footer address{border-top:0;padding-top:0;margin-top:12px}
+ .common-site-footer h2{margin-bottom:9px}
+ .common-site-footer .college-foot-explore a{display:flex;align-items:center;min-height:29px}
+ body .common-site-footer .college-foot-directions{width:fit-content;min-height:44px;gap:12px;margin-top:13px}
+ .common-site-footer .college-foot-end{flex-wrap:wrap;margin-top:24px;padding-top:11px;font-size:.8rem;gap:6px 13px}
+ .common-site-footer .college-foot-end a{padding-block:5px}
+}
+.college-word-sources .ncte-word{color:#183454}
+.college-word-sources .ncte-word summary{font-weight:700}
