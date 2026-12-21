@@ -308,15 +308,17 @@ main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
 }
 /* Shared rank ribbon, separate from the original winner photos. */
 #main :is(.rank-slide .portrait,.exam-photo){
- position:relative;aspect-ratio:148/211;max-height:16.5rem;
+ position:relative;aspect-ratio:auto;max-height:none;
+ padding:2.5rem .625rem .625rem;
  background:var(--ivory);
 }
 #main :is(.rank-slide .portrait,.exam-photo) img{
- display:block;width:100%;height:100%;object-fit:contain;object-position:center top;
+ display:block;width:100%;height:auto;max-height:15rem;aspect-ratio:148/211;
+ object-fit:contain;object-position:center;border-radius:4px;
 }
 #main .rank-ribbon{
  position:absolute;inset:0 .4rem auto auto;display:grid;justify-items:center;
- width:clamp(1.5rem,20%,2.5rem);height:clamp(1.9rem,18%,3rem);padding-top:.25rem;
+ width:clamp(1.5rem,20%,2.5rem);height:2rem;padding-top:.25rem;
  color:#432c04;font:600 clamp(.95rem,1.6vw,1.4rem)/1 var(--serif);
  background:linear-gradient(100deg,#c79939,#ebc263 14%,#ffe89a 46%,#d7a545 100%);
  clip-path:polygon(0 0,100% 0,100% 100%,50% 79%,0 100%);
