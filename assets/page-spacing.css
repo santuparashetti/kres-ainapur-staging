@@ -1,0 +1,98 @@
+/* Banner heights follow the Results page; the three photo treatments keep their own artwork. */
+:root{
+ --college-banner-height:clamp(215px,15.25vw,313px);
+ --college-footer-gap:clamp(24px,3vw,52px);
+}
+body footer.common-site-footer{margin-top:var(--college-footer-gap)}
+.shared-page-banner .page-banner-inner{height:var(--college-banner-height);min-height:0}
+.shared-page-banner .page-banner-copy{align-self:center;padding-block:8px}
+.shared-page-banner .page-banner-breadcrumb{margin-bottom:clamp(10px,.9vw,18px)}
+body .shared-page-banner .page-banner-copy h1{margin-bottom:clamp(11px,1.25vw,25px)}
+.shared-page-banner .page-banner-art{max-height:100%;min-height:0}
+.shared-page-banner-photo .page-banner-art{height:calc(var(--college-banner-height) - 26px);margin:0}
+.shared-page-banner-photo .page-banner-art img{height:100%;max-height:none;aspect-ratio:auto}
+.shared-page-banner .page-banner-actions{margin-top:clamp(10px,1.25vw,20px);gap:8px 16px}
+body:has(.faq-layout) .shared-page-banner .page-banner-copy h1{font-size:clamp(33px,3.24vw,66px)}
+.blue-reference-home .hero .hero-grid{
+  height:var(--college-banner-height);
+  min-height:0;
+  grid-template-columns:minmax(0,47%) minmax(0,53%);
+  align-items:center;
+  gap:0;
+  padding-block:0;
+}
+.blue-reference-home .hero .hero-copy{padding:8px 12px 8px 0}
+.blue-reference-home .hero h1{font-size:clamp(1.7rem,2.7vw,2.85rem);margin-top:10px}
+.blue-reference-home .hero h1 span{white-space:normal}
+.blue-reference-home .hero .home-place{font-size:.67rem}
+.blue-reference-home .hero-copy>p:not(.eyebrow){font-size:clamp(.8rem,1.02vw,1.06rem);margin-top:11px;line-height:1.38;max-width:42ch}
+.blue-reference-home .hero-copy .actions{margin-top:12px;gap:5px 14px}
+.blue-reference-home .hero .button,.blue-reference-home .hero .home-secondary{font-size:clamp(.75rem,.88vw,.91rem);min-height:40px;min-width:0}
+.blue-reference-home .hero .home-hero-photo{height:100%;min-height:0;aspect-ratio:auto}
+.blue-reference-home .hero .home-hero-photo img{object-fit:contain;object-position:center center}
+@media(min-width:661px) and (max-width:880px){
+ .blue-reference-home .hero .hero-grid{width:92%}
+}
+@media(max-width:660px){
+ :root{--college-banner-height:calc(141px + 32.9vw);--college-footer-gap:24px}
+ .shared-page-banner .page-banner-inner{grid-template-rows:auto minmax(0,1fr)}
+ .shared-page-banner .page-banner-copy{padding:17px 0 8px}
+ .shared-page-banner .page-banner-art,.shared-page-banner-photo .page-banner-art{height:100%;margin:0}
+ .shared-page-banner .page-banner-art img{height:100%;object-fit:contain;object-position:bottom center}
+ .shared-page-banner-photo .page-banner-art img{height:100%;object-fit:cover;object-position:center 39%}
+ .shared-page-banner-photo .page-banner-art{border-radius:27px 5px 5px 5px}
+ .shared-page-banner .page-banner-actions{margin-top:10px}
+ .shared-page-banner .page-banner-primary{min-height:40px}
+ .blue-reference-home .hero .hero-grid{width:92%;grid-template-columns:minmax(0,56%) minmax(0,44%)}
+ .blue-reference-home .hero h1{font-size:clamp(1.35rem,4.8vw,1.9rem);margin-top:8px}
+ .blue-reference-home .hero h1 em{font-size:1.08em}
+ .blue-reference-home .hero-copy>p:not(.eyebrow){font-size:clamp(.76rem,2.7vw,.88rem);margin-top:9px}
+ .blue-reference-home .hero-copy .actions{display:flex;gap:3px 10px;margin-top:8px}
+ .blue-reference-home .hero .button,.blue-reference-home .hero .home-secondary{min-height:36px;font-size:.72rem}
+}
+@media(max-width:430px){
+ :root{--college-banner-height:calc(147px + 32.9vw)}
+ .shared-page-banner .page-banner-copy{padding-top:13px}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-copy h1{font-size:clamp(27px,7.35vw,32px)}
+ .shared-page-banner .page-banner-actions a{font-size:.78rem}
+ .shared-page-banner .page-banner-primary{padding-inline:10px}
+}
+.blue-reference-home .hero .hero-grid{grid-template-rows:minmax(0,1fr)}
+.blue-reference-home .hero .hero-copy .home-place{margin:0}
+.blue-reference-home .hero .home-hero-photo{align-self:center;max-height:100%}
+@media(max-width:660px){
+ .blue-reference-home .hero .hero-grid{grid-template-columns:minmax(0,57%) minmax(0,43%);grid-template-rows:auto auto minmax(0,1fr) auto;align-items:start;padding-block:14px 12px;column-gap:0}
+ .blue-reference-home .hero .hero-copy{display:contents}
+ .blue-reference-home .hero .hero-copy>.home-place{grid-column:1;grid-row:1}
+ .blue-reference-home .hero .hero-copy>h1{grid-column:1;grid-row:2;padding-right:6px;font-size:clamp(1.35rem,4.9vw,2.05rem)}
+ .blue-reference-home .hero .hero-copy>p:not(.eyebrow){grid-column:1;grid-row:3;padding-right:6px}
+ .blue-reference-home .hero .hero-copy>.actions{grid-column:1/-1;grid-row:4;margin-top:5px;align-self:end}
+ .blue-reference-home .hero .home-hero-photo{grid-column:2;grid-row:1/4}
+}
+@media(min-width:661px){
+ .blue-reference-home .hero .hero-copy h1 span,.blue-reference-home .hero .hero-copy h1 em{display:inline}
+ .blue-reference-home .hero .hero-copy h1 em{font-size:1.06em}
+}
+@media(min-width:661px) and (max-width:1450px){
+ body .shared-page-banner-photo:has(.page-banner-actions) .page-banner-copy h1{font-size:clamp(30px,3.35vw,48px)}
+}
+@media(min-width:661px) and (max-width:880px){
+ .blue-reference-home .hero .hero-copy h1{font-size:clamp(1.5rem,3.3vw,1.85rem)}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-summary{font-size:.87rem}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-actions{gap:5px 12px}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-primary{padding-inline:10px}
+}
+@media(min-width:661px) and (max-width:880px){
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-copy{padding-block:4px}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-breadcrumb{margin-bottom:6px}
+ body .shared-page-banner-photo:has(.page-banner-actions) .page-banner-copy h1{margin-bottom:8px}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-actions{margin-top:7px}
+ .shared-page-banner-photo:has(.page-banner-actions) .page-banner-primary{min-height:40px}
+}
+@media(min-width:881px) and (max-width:1020px){
+ .blue-reference-home .hero .hero-grid{grid-template-columns:minmax(0,50%) minmax(0,50%)}
+ .blue-reference-home .hero .hero-copy{padding-block:5px}
+ .blue-reference-home .hero .hero-copy h1{font-size:1.49rem;margin-top:7px}
+ .blue-reference-home .hero-copy>p:not(.eyebrow){margin-top:7px}
+ .blue-reference-home .hero-copy .actions{margin-top:8px}
+}
