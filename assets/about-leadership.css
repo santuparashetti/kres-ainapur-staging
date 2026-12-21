@@ -1,0 +1,95 @@
+#main .about-leadership {background: #fbf5eb;}
+#main .about-leadership-inner {--leadership-gold: #d39722; --leadership-rule: #d6cbb9;}
+.leadership-heading {padding-inline: clamp(0px, 1.3vw, 1.25rem); margin-block-end: clamp(1rem, 2vw, 1.75rem);}
+#main .leadership-heading h2 {
+  color: var(--navy);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
+  line-height: 1.08;
+  margin-block: .55rem;
+}
+#main .leadership-heading h2 em {font-style: italic; color: inherit;}
+#main .leadership-heading > p:last-child {font-size: clamp(1rem, 1.6vw, 1.35rem); line-height: 1.4;}
+#main .leadership-founders, #main .leadership-members {list-style: none; margin: 0; padding: 0;}
+#main .leadership-founders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-radius: clamp(.65rem, 1.25vw, 1rem);
+  background: radial-gradient(ellipse at center, #102f49, #092840 76%);
+  color: #fff9f3;
+  padding: clamp(1rem, 1.5vw, 1.35rem) 0;
+}
+.leadership-founder {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(.75rem, 1.6vw, 1.25rem);
+  padding-inline: clamp(.85rem, 2.5vw, 2.8rem);
+  position: relative;
+}
+.leadership-founder + .leadership-founder::before {
+  content: ""; position: absolute; inset-block: 6%; inset-inline-start: 0;
+  width: 2px; background: #ffd477;
+}
+.leadership-medallion {
+  display: grid; place-items: center;
+  aspect-ratio: 260 / 230;
+  background: url("about-reference/leadership-wreath.svg") center/contain no-repeat;
+}
+#main .leadership-medallion img {
+  width: 81.1%; height: auto; aspect-ratio: 1; border-radius: 50%;
+  object-fit: contain;
+}
+#main .leadership-founder h3 {
+  color: #fff9f3; font: 650 clamp(1.35rem, 2.5vw, 2.5rem)/1.08 var(--serif);
+  overflow-wrap: break-word;
+}
+#main .leadership-founder p {
+  color: #ffda80; font-size: clamp(.95rem, 1.65vw, 1.4rem);
+  line-height: 1.35; margin-top: .45rem;
+}
+#main .leadership-divider {
+  display: flex; align-items: center; gap: clamp(.65rem, 2vw, 2rem);
+  padding-inline: clamp(0px, 1.3vw, 1.25rem);
+  margin-block: clamp(1rem, 2vw, 1.65rem) .55rem;
+  color: var(--navy); font: 650 clamp(1.35rem, 2.8vw, 2.5rem)/1.1 var(--serif);
+  text-align: center;
+}
+.leadership-divider::before, .leadership-divider::after {content: ""; flex: 1; height: 2px; background: var(--leadership-gold);}
+#main .leadership-members {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));}
+.leadership-member {
+  min-width: 0;
+  display: grid; align-items: center;
+  grid-template-columns: clamp(3.4rem, 8.4vw, 7.4rem) minmax(0, 1fr);
+  gap: clamp(.65rem, 1vw, 1rem);
+  padding: .65rem clamp(.5rem, 1.5vw, 1.35rem);
+}
+#main .leadership-member .about-portrait-frame {
+  width: 100%; height: auto; aspect-ratio: 1;
+  border: 0; border-radius: 50%; padding: 0; overflow: hidden;
+}
+#main .leadership-member .about-portrait-crop {height: 100%; display: grid; place-items: center;}
+#main .leadership-member .about-portrait-crop img {width: 100%; height: 100%; object-fit: cover;}
+#main .leadership-member h4 {margin: 0; color: var(--navy); font: 650 clamp(1.02rem, 1.85vw, 1.65rem)/1.17 var(--serif); overflow-wrap: break-word;}
+#main .leadership-member p {margin: .25rem 0 0; font-size: clamp(.95rem, 1.45vw, 1.25rem); line-height: 1.25;}
+@media (min-width: 58rem) {.leadership-member:nth-child(n+4) {border-top: 1px solid var(--leadership-rule);}}
+@media (max-width: 57.99rem) {
+  #main .leadership-members {grid-template-columns: repeat(2, minmax(0, 1fr));}
+  .leadership-member:nth-child(n+3) {border-top: 1px solid var(--leadership-rule);}
+}
+@media (max-width: 39.99rem) {
+  #main .leadership-founders, #main .leadership-members {grid-template-columns: 1fr;}
+  .leadership-founder {grid-template-columns: clamp(5.8rem, 29vw, 8rem) minmax(0, 1fr); padding-block: .35rem;}
+  .leadership-founder + .leadership-founder {margin-top: .65rem; padding-top: 1rem;}
+  .leadership-founder + .leadership-founder::before {inset: 0 1rem auto; width: auto; height: 1px;}
+  .leadership-member:nth-child(n+2) {border-top: 1px solid var(--leadership-rule);}
+}
+#main .leadership-member .about-portrait-frame {
+  background: radial-gradient(ellipse at 40% 110%, #ffdc67, var(--committee-matte, #ffdf70) 68%);
+}
+#main .leadership-member .about-portrait-crop {
+  mask: url("about-reference/portrait-feather.svg") center / 100% 100% no-repeat;
+}
+@media (min-width: 75rem) {
+  #main .leadership-founder:first-child h3 {font-size: clamp(1.8rem, 2.25vw, 2.15rem);}
+  #main .leadership-member h4 {font-size: clamp(1.25rem, 1.63vw, 1.48rem);}
+}
