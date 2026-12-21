@@ -251,7 +251,8 @@ main [lang="kn"]{font-family:"Noto Sans Kannada",Tunga,sans-serif;font-style:nor
 #main .faculty-principal-role{font-size:1rem}
 #main .faculty-principal a{color:var(--gold-light)}
 #main .exam-score,#main .rank-text{font-variant-numeric:tabular-nums}
-#main .hero,.home-honours,.about-leadership{background:var(--ivory)}
+#main .hero{background:var(--white)}
+.home-honours,.about-leadership{background:var(--ivory)}
 main :is(.eyebrow,.about-eyebrow){margin-block-end:.5rem}
 @media(min-width:75rem){#main .principal .home-quote-copy p{font-size:1.5rem;line-height:1.3333}}
 
