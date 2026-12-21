@@ -117,3 +117,6 @@
 .about-reference-page .about-committee h3[lang=kn]{font-family:LeadershipKannada,system-ui,sans-serif;font-size:calc(14.5 * var(--au));letter-spacing:0;font-weight:700;line-height:1.26;margin-top:calc(5 * var(--au))}
 .about-reference-page .about-people{row-gap:calc(16 * var(--au))}
 
+
+/* Keep the building base and foreground in the shallow banner crop. */
+body.about-reference-page .shared-page-banner-photo .page-banner-art img{object-position:center bottom}
