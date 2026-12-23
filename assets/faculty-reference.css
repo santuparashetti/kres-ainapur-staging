@@ -81,7 +81,7 @@
 #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:3;}
 #main [aria-labelledby="support-faculty"] .faculty-people {--directory-columns:2;max-width:460px;margin-inline:auto;--profile-name-min:0;}
 @media(min-width:1200px) {
-  #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:6;--profile-name-min:2.6em;}
+  #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:6;--profile-name-min:0;}
 }
 @media(max-width:600px) {
   #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:2;}
