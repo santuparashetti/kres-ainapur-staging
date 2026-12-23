@@ -44,3 +44,8 @@
 @media(max-width:55.99rem){
  #main .principal-welcome-art{max-width:min(85%,26rem);}
 }
+
+/* Keep the principal's welcome heading compact on narrow phones. */
+@media(max-width:34rem){
+ #main .principal-welcome h2 {font-size:clamp(1.125rem,5.5vw,1.75rem);}
+}
