@@ -75,3 +75,7 @@
  .exam-year+.exam-year{margin-top:calc(30 * var(--nu))}
 }
 }
+
+/* Fragment navigation focuses these non-interactive year sections.
+   Keep the focus indicator on links and controls, not the entire result group. */
+.results-reference-page .exam-year[tabindex="-1"]:focus{outline:none;}
