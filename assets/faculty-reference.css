@@ -66,7 +66,7 @@
  .faculty-principal-photo img{width:clamp(67px,21vw,96px)}.faculty-book{display:none}.faculty-principal-copy{padding-left:12px}
  .faculty-principal a{;margin-top:9px;display:inline}
  .faculty-people,.faculty-support .faculty-people{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
- .faculty-person img{width:92px}.faculty-support .faculty-person:last-child{grid-column:1/-1}
+ .faculty-person img{width:92px}.faculty-support .faculty-person:last-child:nth-child(odd){grid-column:1/-1}
  .faculty-reference-page .faculty-group h2{;gap:9px;margin-bottom:17px}
  .faculty-reference-page .ncte-footer-grid{grid-template-columns:1fr}
  .faculty-reference-page .ncte-footer-grid>div+div{padding-left:0;border-left:0}
@@ -75,3 +75,14 @@
 }
 
 #main [aria-labelledby="teaching-faculty"] {--profile-name-min: 0;}
+
+/* The current roster has six teachers and two support staff. Keep complete rows
+   at common screen sizes and center the smaller support directory. */
+#main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:3;}
+#main [aria-labelledby="support-faculty"] .faculty-people {--directory-columns:2;max-width:460px;margin-inline:auto;--profile-name-min:0;}
+@media(min-width:1200px) {
+  #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:6;--profile-name-min:2.6em;}
+}
+@media(max-width:600px) {
+  #main [aria-labelledby="teaching-faculty"] .faculty-people {--directory-columns:2;}
+}
