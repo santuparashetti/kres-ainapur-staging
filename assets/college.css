@@ -346,3 +346,14 @@ footer .brand:before{background:#e7efff;color:var(--navy)}
 @media(min-width:881px){.blue-reference-home section.section.two-col:has(.campus-img){padding-top:calc(25 * var(--u));padding-bottom:calc(34 * var(--u))}}
 @media(max-width:680px){.blue-reference-home section.section.two-col:has(.campus-img){row-gap:13px}.blue-reference-home section.section.two-col:has(.campus-img) .prose{padding-block:5px 0}}
 }
+
+/* Clear entry to past-year toppers and result sheets on the homepage. */
+#main .home-honours .rank-foot .past-results-button {
+  display:inline-flex;align-items:center;justify-content:center;gap:.65rem;
+  min-height:44px;padding:.55rem 1rem;border-radius:6px;background:#0e2d55;
+  color:#fff;text-decoration:none;white-space:nowrap;max-width:100%;
+}
+#main .home-honours .rank-foot .past-results-button::after {content:none;}
+#main .home-honours .rank-foot .past-results-button span {color:#f5cf74;}
+#main .home-honours .rank-foot .past-results-button:hover {background:#173d67;}
+#main .home-honours .rank-foot .past-results-button:focus-visible {outline:2px solid #a06b15;outline-offset:3px;}
