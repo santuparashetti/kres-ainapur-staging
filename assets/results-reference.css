@@ -79,3 +79,13 @@
 /* Fragment navigation focuses these non-interactive year sections.
    Keep the focus indicator on links and controls, not the entire result group. */
 .results-reference-page .exam-year[tabindex="-1"]:focus{outline:none;}
+
+/* Topper names retain the navy card's original compact score treatment. */
+#main .exam-score .exam-student-name {
+ color:var(--white);font-family:var(--sans);font-size:clamp(.95rem,1.35vw,1.06rem);
+ line-height:1.3;font-weight:600;text-wrap:balance;overflow-wrap:anywhere;
+}
+
+/* Same two-line student/score pattern as the homepage topper cards. */
+#main .exam-score .exam-score-line {display:block;white-space:nowrap;}
+#main .exam-score .exam-score-line strong {display:inline;border:0;width:auto;padding:0;}
